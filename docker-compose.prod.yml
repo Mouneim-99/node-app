@@ -1,0 +1,8 @@
+services:
+  node-app:
+    container_name: express-node-app-container
+    build: .
+    environment:
+      - NODE_ENV=Production
+
+      
