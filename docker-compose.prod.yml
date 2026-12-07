@@ -1,8 +1,13 @@
 services:
   node-app:
     container_name: express-node-app-container
-    build: .
+    
+    build: 
+      context: .
+      target: production
+    
     environment:
       - NODE_ENV=Production
+    command: npm start
 
       

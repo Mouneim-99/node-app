@@ -1,9 +1,17 @@
 services:
   node-app:
+    
     container_name: express-node-app-container
-    build: .
+    
+    build:    
+      context: .
+      target: development
+    
     volumes:
       - ./src:/app/src:ro
+    
     environment:
       - NODE_ENV=Development
+    
+    command: npm run start-dev
  
